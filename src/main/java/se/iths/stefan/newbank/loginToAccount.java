@@ -12,7 +12,7 @@ public class loginToAccount {
     private static final String URL = "jdbc:mysql://localhost:3306/mydb";
     private static final String USER = "root";
     private static final String PASSWORD = "Steffe05";
-//
+
     // Konstruktor som körs när objektet skapas
     public void login() {
         Scanner scanner = new Scanner(System.in);
