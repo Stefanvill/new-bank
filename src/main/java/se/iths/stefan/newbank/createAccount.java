@@ -21,7 +21,7 @@ public class createAccount {
     public String getPassword(){
         return password;
     }
-
+//
     public void create(){
         try (Connection conn = DriverManager.getConnection(url, user, password)) {
             System.out.println("Ansluten till databas");

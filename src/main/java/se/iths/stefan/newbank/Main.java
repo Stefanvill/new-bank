@@ -16,6 +16,7 @@ public class Main {
         frame.setDefaultCloseOperation(WindowConstants.EXIT_ON_CLOSE);
         frame.setSize(900,600);
         frame.setLocationRelativeTo(null);
+        //
 
 
         //login.login();
