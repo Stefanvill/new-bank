@@ -12,17 +12,20 @@ public class createAccount {
     private String password = "Steffe05";
 
 
-    public String getUrl(){
+    public String getUrl() {
         return url;
     }
-    public String getUser(){
+
+    public String getUser() {
         return user;
     }
-    public String getPassword(){
+
+    public String getPassword() {
         return password;
     }
-//
-    public void create(){
+
+    //
+    public void create() {
         try (Connection conn = DriverManager.getConnection(url, user, password)) {
             System.out.println("Ansluten till databas");
 
@@ -49,4 +52,4 @@ public class createAccount {
         }
 
     }
-}
+}//

@@ -55,7 +55,7 @@ public class loginToAccount {
         } catch (SQLException e) {
             e.printStackTrace();
         }
-
+//
         // Om ingen användare hittades, returnera false
         return false;
     }

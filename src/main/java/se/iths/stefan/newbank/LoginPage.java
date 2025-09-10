@@ -126,6 +126,7 @@ public class LoginPage {
         infoFrame.setVisible(true);
     }
 
+    //
     // Simple User class to hold user info
     static class User {
         String username;
